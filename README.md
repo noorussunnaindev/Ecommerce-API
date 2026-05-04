@@ -71,5 +71,3 @@ npm test
 - Runs integration tests
 
 ---
-
-**Happy coding!**
